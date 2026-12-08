@@ -72,6 +72,15 @@ jobs:
             git remote remove "$remote"
             git status
           done
+      - name: Install missing Python dependencies
+        run: |
+          if [ -x /opt/uv/tools/qmk/bin/python3 ]; then
+            if command -v uv >/dev/null 2>&1; then
+              uv pip install --python /opt/uv/tools/qmk/bin/python3 appdirs
+            else
+              /opt/uv/tools/qmk/bin/python3 -m pip install appdirs
+            fi
+          fi
       - name: Submodules
         run: |
           git config --global --add safe.directory '*'
