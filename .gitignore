@@ -25,7 +25,6 @@
 api_data/v1
 quantum/version.h
 *.bin
-!firmware/*.bin
 *.eep
 *.hex
 *.qmk
