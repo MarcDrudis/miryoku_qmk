@@ -57,6 +57,7 @@ build/
 cmake-build-debug
 CMakeLists.txt
 *.pdf
+!keymap-diagram.pdf
 
 # Let these ones be user specific, since we have so many different configurations
 *.code-workspace
